@@ -236,5 +236,38 @@ Changes to be committed:
   (use "git restore --staged <file>..." to unstage)
         modified:   Readme.txt
 
+Thinker@DESKTOP-ED941M0 MINGW64 ~/BAYANGG_IT120_ACT1 (BAYANG_B3)
+$ git add Readme.txt
+
+Thinker@DESKTOP-ED941M0 MINGW64 ~/BAYANGG_IT120_ACT1 (BAYANG_B3)
+$ git commit -m "insert commands"
+[BAYANG_B3 e16c322] insert commands
+ 1 file changed, 240 insertions(+)
+
+Thinker@DESKTOP-ED941M0 MINGW64 ~/BAYANGG_IT120_ACT1 (BAYANG_B3)
+$ git checkout BAYANG_B4
+Switched to branch 'BAYANG_B4'
+
+Thinker@DESKTOP-ED941M0 MINGW64 ~/BAYANGG_IT120_ACT1 (BAYANG_B4)
+$ git checkout BAYANG_B3 -- Readme.txt
+
+Thinker@DESKTOP-ED941M0 MINGW64 ~/BAYANGG_IT120_ACT1 (BAYANG_B4)
+$ git rm Test.py
+rm 'Test.py'
+
+Thinker@DESKTOP-ED941M0 MINGW64 ~/BAYANGG_IT120_ACT1 (BAYANG_B4)
+$ git commit -m "remove Test.py"
+[BAYANG_B4 861d7c8] remove Test.py
+ 2 files changed, 240 insertions(+), 2 deletions(-)
+ delete mode 100644 Test.py
+
+Thinker@DESKTOP-ED941M0 MINGW64 ~/BAYANGG_IT120_ACT1 (BAYANG_B4)
+$ git status
+On branch BAYANG_B4
+nothing to commit, working tree clean
+
+
+
+
 
 
